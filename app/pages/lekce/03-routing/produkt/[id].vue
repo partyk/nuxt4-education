@@ -1,18 +1,18 @@
 <script setup lang="ts">
 definePageMeta({
-  // vrátí false → 404, stránka se vůbec nevykreslí
-  validate: route => /^\d+$/.test(String(route.params.id)),
-})
+    // vrátí false → 404, stránka se vůbec nevykreslí
+    validate: route => /^\d+$/.test(String(route.params.id)),
+});
 
-const route = useRoute()
+const route = useRoute();
 </script>
 
 <template>
-  <main>
-    <h1>Produkt {{ route.params.id }}</h1>
-    <!-- parametr z URL je vždy text -->
-    <p>typeof id: {{ typeof route.params.id }}</p>
-    <p>barva z query: {{ route.query.barva ?? 'neuvedena' }}</p>
-    <NuxtLink to="/lekce/03-routing">Zpět</NuxtLink>
-  </main>
+    <main>
+        <h1>Produkt {{ route.params.id }}</h1>
+        <!-- parametr z URL je vždy text -->
+        <p>typeof id: {{ typeof route.params.id }}</p>
+        <p>barva z query: {{ route.query.barva ?? 'neuvedena' }}</p>
+        <NuxtLink to="/lekce/03-routing">Zpět</NuxtLink>
+    </main>
 </template>

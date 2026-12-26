@@ -1,9 +1,9 @@
 <script setup lang="ts">
 // Tenhle řádek uvidíš v terminálu i v konzoli prohlížeče
-console.log('[page] setup běží na', import.meta.server ? 'serveru' : 'klientu')
+console.log('[page] setup běží na', import.meta.server ? 'serveru' : 'klientu');
 
-const {data} = await useFetch('/api/lekce/01-start/info')
-const kliknuti = ref(0)
+const {data} = await useFetch('/api/lekce/01-start/info');
+const kliknuti = ref(0);
 </script>
 
 <template>

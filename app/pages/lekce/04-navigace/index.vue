@@ -1,9 +1,9 @@
 <script setup lang="ts">
-const hledat = ref('')
+const hledat = ref('');
 
 // programová navigace: až po akci uživatele, proto ne NuxtLink
 async function odeslat() {
-    await navigateTo({path: '/lekce/04-navigace/cil', query: {q: hledat.value}})
+    await navigateTo({path: '/lekce/04-navigace/cil', query: {q: hledat.value}});
 }
 </script>
 

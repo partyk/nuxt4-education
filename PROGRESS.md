@@ -1,6 +1,6 @@
 # Postup
 Poslední lekce: 5, Layouts a přechody (hotovo, 2026-12-26)
-Další: nastavit ESLint (mimo osnovu), potom 6 komponenty (až žák řekne)
+Další: 6 komponenty (až žák řekne); ESLint nastaven 2026-12-26 (`eslint-config-standart-partyk` 3.0.0-beta.0 + `@nuxt/eslint`)
 
 ## Lekce
 - [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
@@ -16,6 +16,7 @@ Další: nastavit ESLint (mimo osnovu), potom 6 komponenty (až žák řekne)
 - TypeScript: `[]` jako typ znamená prázdné pole (správně `string[]`), `number` × `Number`
 
 ## Vrátit se k
+- ESLint checker: v `nuxt.config.ts` je `eslintPath: 'eslint'` (obchází chybu `@nuxt/eslint` 1.17.0 s ESLint 10); po upgradu zkusit odebrat
 - Moduly (`npx nuxt module add`), šablony `ui`, `content`, `module`, `layer`
 - `[ssr]` logy v konzoli (devLogs): v Nuxt 4.7.1 se samy nevypsaly, s pluginem na hook `dev:ssr-logs` ano; vrátit se u lekce 17
 - Prefetch komponent v dev režimu neběží (jen v `build` + `preview`)

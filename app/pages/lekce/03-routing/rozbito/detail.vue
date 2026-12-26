@@ -1,3 +1,3 @@
 <template>
-  <p>Tohle nikdo neuvidí</p>
+    <p>Tohle nikdo neuvidí</p>
 </template>

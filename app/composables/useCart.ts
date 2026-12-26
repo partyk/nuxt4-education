@@ -1,11 +1,11 @@
-import {computed} from "vue";
+import {computed} from 'vue';
 
 export function useCart() {
     // uvnitř funkce: každé volání dostane vlastní stav
     const prices = ref<number[]>([]);
     const add = (price: number): [] => prices.value.push(price);
 
-    const priceAll = computed((): Number => prices.value.reduce((accumulator, currentValue) => accumulator + currentValue, 0));
+    const priceAll = computed((): number => prices.value.reduce((accumulator, currentValue) => accumulator + currentValue, 0));
 
     return {prices, add, priceAll};
 }

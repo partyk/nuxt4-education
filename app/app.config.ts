@@ -1,3 +1,3 @@
 export default defineAppConfig({
-  title: 'Nuxt 4 lekce',
-})
+    title: 'Nuxt 4 lekce',
+});

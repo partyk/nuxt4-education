@@ -1,12 +1,12 @@
 <script setup lang="ts">
 // stav layoutu přežije přechod mezi stránkami se stejným layoutem
-const kliknuti = ref(0)
+const kliknuti = ref(0);
 
-const props = defineProps<{ title?: string }>()
-const appConfig = useAppConfig()
+const props = defineProps<{title?: string}>();
+const appConfig = useAppConfig();
 
 // computed: layout se mezi stránkami nevytváří znovu, hodnota se musí umět změnit
-const pageTitle = computed(() => props.title ?? appConfig.title)
+const pageTitle = computed(() => props.title ?? appConfig.title);
 
 useHead({
     title: pageTitle,

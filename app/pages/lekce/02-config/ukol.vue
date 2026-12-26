@@ -7,7 +7,7 @@ const {priceAll, add} = useCart();
         <p>
             {{ formatPrice(priceAll) }}
         </p>
-        <button v-on:click.prevent="add(Math.floor(Math.random() * (1000 - 10 + 1)) + 10)">Add</button>
+        <button @click.prevent="add(Math.floor(Math.random() * (1000 - 10 + 1)) + 10)">Add</button>
     </div>
 </template>
 

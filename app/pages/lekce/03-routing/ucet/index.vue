@@ -1,3 +1,3 @@
 <template>
-  <p>Potomek: přehled účtu</p>
+    <p>Potomek: přehled účtu</p>
 </template>

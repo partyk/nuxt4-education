@@ -1,7 +1,7 @@
 <script setup lang="ts">
-useHead({ title: 'Nuxt 4 lekce 2' })
-const counter = useCounter()
-const {count, increment} = useCounter(10)
+useHead({title: 'Nuxt 4 lekce 2'});
+const counter = useCounter();
+const {count, increment} = useCounter(10);
 </script>
 
 <template>

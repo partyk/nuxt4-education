@@ -1,3 +1,3 @@
 <template>
-  <p>Potomek: nastavení</p>
+    <p>Potomek: nastavení</p>
 </template>

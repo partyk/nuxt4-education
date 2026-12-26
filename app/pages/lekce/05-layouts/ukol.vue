@@ -9,8 +9,8 @@ definePageMeta({
     pageTransition: {
         name: 'slide',
         mode: 'out-in', // default },
-    }
-})
+    },
+});
 </script>
 
 <template>
