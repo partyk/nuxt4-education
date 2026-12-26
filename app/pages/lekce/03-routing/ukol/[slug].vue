@@ -1,12 +1,16 @@
 <script setup lang="ts">
 import {articles} from "#shared/utils/articles.ts";
+const route = useRoute()
 
 // jen v [slug].vue
 definePageMeta({
     validate: route => articles.includes(String(route.params.slug)),
 })
 
-const route = useRoute()
+useHead({
+   title: `Článek ${route.params.slug}`,
+});
+
 </script>
 
 <template>
