@@ -1,9 +1,10 @@
 # Postup
-Poslední lekce: 1, Založení projektu (probíhá, 2026-12-26)
-Další: dokončit 1 (úkol + kontrolní otázky), potom 2, `nuxt.config.ts`, auto-imports, `app.vue`
+Poslední lekce: 2, `nuxt.config.ts`, auto-imports, `app.vue` (hotovo, 2026-12-26)
+Další: 3 routing (žák viděl video díl 2 „routing a navigation")
 
 ## Lekce
-- [ ] 1 Založení projektu (probíhá: aplikace založená, ukázka `app/pages/lekce/01-start/`; zbývá úkol `ukol.vue` a kontrola)
+- [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
+- [x] 2 Konfigurace a auto-imports (2026-12-26, kontrola správně)
 
 ## Slabá místa
 - `server/routes` × `server/api` (prefix URL); auto-import v `shared/utils` neplatí pro podsložky
