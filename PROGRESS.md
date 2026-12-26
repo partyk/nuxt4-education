@@ -1,6 +1,6 @@
 # Postup
 Poslední lekce: 5, Layouts a přechody (hotovo, 2026-12-26)
-Další: 6 komponenty (až žák řekne); ESLint nastaven 2026-12-26 (`eslint-config-standart-partyk` 3.0.0-beta.0 + `@nuxt/eslint`)
+Další: 6 komponenty (pojmenování, `Lazy`, `ClientOnly`, `Teleport`); zbývá 25 lekcí z 30 + závěrečný projekt
 
 ## Lekce
 - [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
