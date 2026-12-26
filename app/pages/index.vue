@@ -5,6 +5,7 @@
       <li><NuxtLink to="/lekce/01-start">01 Založení projektu a struktura</NuxtLink></li>
       <li><NuxtLink to="/lekce/02-config">02 Konfigurace a auto-imports</NuxtLink></li>
       <li><NuxtLink to="/lekce/03-routing">03 Routing</NuxtLink></li>
+      <li><NuxtLink to="/lekce/04-navigace">04 NuxtLink a navigateTo</NuxtLink></li>
     </ul>
   </main>
 </template>
