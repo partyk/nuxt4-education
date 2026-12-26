@@ -17,6 +17,7 @@ Další: 6 komponenty (až žák řekne); ESLint nastaven 2026-12-26 (`eslint-co
 
 ## Vrátit se k
 - ESLint checker: v `nuxt.config.ts` je `eslintPath: 'eslint'` (obchází chybu `@nuxt/eslint` 1.17.0 s ESLint 10); po upgradu zkusit odebrat
+- Varování `css.devSourcemap` je chyba Nuxtu 4.7.1 (nuxt/nuxt#37334), neškodná; zmizí s upgradem
 - Moduly (`npx nuxt module add`), šablony `ui`, `content`, `module`, `layer`
 - `[ssr]` logy v konzoli (devLogs): v Nuxt 4.7.1 se samy nevypsaly, s pluginem na hook `dev:ssr-logs` ano; vrátit se u lekce 17
 - Prefetch komponent v dev režimu neběží (jen v `build` + `preview`)
