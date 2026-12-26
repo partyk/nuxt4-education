@@ -6,6 +6,7 @@
       <li><NuxtLink to="/lekce/02-config">02 Konfigurace a auto-imports</NuxtLink></li>
       <li><NuxtLink to="/lekce/03-routing">03 Routing</NuxtLink></li>
       <li><NuxtLink to="/lekce/04-navigace">04 NuxtLink a navigateTo</NuxtLink></li>
+      <li><NuxtLink to="/lekce/05-layouts">05 Layouts a přechody</NuxtLink></li>
     </ul>
   </main>
 </template>

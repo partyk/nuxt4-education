@@ -1,12 +1,13 @@
 # Postup
-Poslední lekce: 4, `NuxtLink`, `navigateTo`, prefetching (hotovo, 2026-12-26)
-Další: 5 layouts a přechody; potom krátké opakování bloku B (po lekci 8)
+Poslední lekce: 5, Layouts a přechody (hotovo, 2026-12-26)
+Další: nastavit ESLint (mimo osnovu), potom 6 komponenty (až žák řekne)
 
 ## Lekce
 - [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
 - [x] 2 Konfigurace a auto-imports (2026-12-26, kontrola správně)
 - [x] 3 Routing (2026-12-26; `articles.ts` je v `shared/utils/`)
 - [x] 4 Navigace (2026-12-26; úkol hotový, kontrolní otázky zapsány do slabých míst)
+- [x] 5 Layouts a přechody (2026-12-26; samostatný layout `ukol.vue` s nadpisem žák vynechal)
 
 ## Slabá místa
 - `NuxtLink` × `@click="navigateTo()"` (skutečný `<a href>`); cizí URL v `navigateTo` vyžaduje `external: true`
