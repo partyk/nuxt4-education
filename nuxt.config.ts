@@ -1,12 +1,21 @@
 // https://nuxt.com/docs/api/configuration/nuxt-config
+import {fileURLToPath} from 'node:url';
+import checker from 'vite-plugin-checker';
+
 export default defineNuxtConfig({
     modules: ['@nuxt/eslint'],
-    eslint: {
-        // lint při každé změně v dev serveru
-        checker: {
-            // výchozí 'eslint/use-at-your-own-risk' s ESLint 10 nefunguje
-            eslintPath: 'eslint',
-        },
+    // ESLint ve stejném checkeru jako vue-tsc, hlášky jsou pak i v panelu Problems
+    vite: {
+        plugins: [
+            checker({
+                // Vite má kořen v app/, cesty níž chceme od kořene projektu
+                root: fileURLToPath(new URL('.', import.meta.url)),
+                eslint: {
+                    lintCommand: 'eslint app server shared',
+                    watchPath: ['app', 'server', 'shared'],
+                },
+            }),
+        ],
     },
     // kontrola typů v dev serveru i při buildu (potřebuje balíček vue-tsc)
     typescript: {typeCheck: true},

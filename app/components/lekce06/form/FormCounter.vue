@@ -13,7 +13,7 @@ onMounted(() => {
 
 <template>
     <form action="">
-        <textarea v-model="description" v-on:input="handleChange"></textarea>
+        <textarea v-model="description" v-on:input="handleChange" />
         <p>
             Délka textu je {{count}}
         </p>

@@ -2,7 +2,7 @@
 // import FormCounter from "~/components/form/FormCounter.vue";
 
 useHead({
-    title: 'Nuxt 4 lekce - 06 ukol'
+    title: 'Nuxt 4 lekce - 06 ukol',
 });
 
 const active = ref<boolean>(false);
@@ -12,7 +12,7 @@ const active = ref<boolean>(false);
     <div>
         <h2>Úkol 06</h2>
         <LazyLekce06FormCounter v-if="active"/>
-        <button type="button" v-else @click.prevent="active = true">Napiš text</button>
+        <button v-else type="button" @click.prevent="active = true">Napiš text</button>
     </div>
 </template>
 
