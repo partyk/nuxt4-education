@@ -3,6 +3,6 @@ export default defineEventHandler(() => {
 
     return {
         zprava: pozdrav('server/api'),
-        node: process.version,
+        node: process?.version || 'none',
     };
 });

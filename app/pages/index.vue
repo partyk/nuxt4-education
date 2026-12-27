@@ -7,6 +7,7 @@
             <li><NuxtLink to="/lekce/03-routing">03 Routing</NuxtLink></li>
             <li><NuxtLink to="/lekce/04-navigace">04 NuxtLink a navigateTo</NuxtLink></li>
             <li><NuxtLink to="/lekce/05-layouts">05 Layouts a přechody</NuxtLink></li>
+            <li><NuxtLink to="/lekce/06-komponenty">06 Komponenty</NuxtLink></li>
         </ul>
     </main>
 </template>

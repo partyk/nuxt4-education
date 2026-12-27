@@ -1,4 +1,7 @@
-export function formatPrice(price: number): string {
+/**
+ * @param price {number}
+ */
+export function formatPrice(price: number = 0): string {
     return new Intl.NumberFormat('cs-CZ', {
         style: 'currency',
         currency: 'CZK',

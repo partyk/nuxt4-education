@@ -1,5 +1,5 @@
 <script setup lang="ts">
-const id = ref<number, string>(1);
+const id = ref<number>(1);
 const {data} = await useFetch('/api/lekce/01-start/products');
 
 const handleSubmit = async () => {

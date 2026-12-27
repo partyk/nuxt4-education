@@ -9,7 +9,11 @@ const {count, increment} = useCounter(10);
         <h1>02 Konfigurace a auto-imports</h1>
 
         <!-- PAST: ref schovaný v objektu se v šabloně sám nerozbalí -->
-        <p>Špatně: {{ counter.count + 1 }}</p>
+        <p>
+            Špatně:
+            <!-- @vue-expect-error záměrná past -->
+            {{ counter.count  + 1 }}
+        </p>
         <!-- proměnná na nejvyšší úrovni se rozbalí -->
         <p>Správně: {{ count + 1 }}</p>
 

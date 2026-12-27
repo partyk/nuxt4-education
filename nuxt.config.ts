@@ -8,6 +8,8 @@ export default defineNuxtConfig({
             eslintPath: 'eslint',
         },
     },
+    // kontrola typů v dev serveru i při buildu (potřebuje balíček vue-tsc)
+    typescript: {typeCheck: true},
     compatibilityDate: '2025-07-15',
     devtools: {enabled: true},
 
