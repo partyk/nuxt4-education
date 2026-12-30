@@ -10,6 +10,7 @@
             <li><NuxtLink to="/lekce/06-komponenty">06 Komponenty</NuxtLink></li>
             <li><NuxtLink to="/lekce/07-composables">07 Composables a utils</NuxtLink></li>
             <li><NuxtLink to="/lekce/08-styly">08 Assets a styly</NuxtLink></li>
+            <li><NuxtLink to="/lekce/09-data">09 Načítání dat</NuxtLink></li>
         </ul>
     </main>
 </template>

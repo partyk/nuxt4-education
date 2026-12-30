@@ -1,6 +1,6 @@
 # Postup
-Poslední lekce: 8, Assets a styly (hotovo, 2026-12-30)
-Další: 9 `useFetch`, `useAsyncData`, `$fetch`; zbývá 22 lekcí z 30 + závěrečný projekt
+Poslední lekce: 9, useFetch, useAsyncData, $fetch (hotovo, 2026-12-30)
+Další: 10 cache a sdílení dat (`useNuxtData`, `refreshNuxtData`, `createUseFetch`); zbývá 21 lekcí z 30 + závěrečný projekt
 
 ## Lekce
 - [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
@@ -11,8 +11,11 @@ Další: 9 `useFetch`, `useAsyncData`, `$fetch`; zbývá 22 lekcí z 30 + závě
 - [x] 6 Komponenty (2026-12-27; úkol hotový, kontrola správně po doplnění)
 - [x] 7 Composables a utils (2026-12-27; úkol hotový, bonus `useCookie` neudělán)
 - [x] 8 Assets a styly (2026-12-30; `v-bind()` v úkolu doplnil lektor, kontrola 3 opravena)
+- [x] 9 useFetch, useAsyncData, $fetch (2026-12-30; úkol hotový, kontrolní otázky po vysvětlení)
 
 ## Slabá místa
+- `$fetch` × `useFetch`: akce uživatele × data pro vykreslení; po F5 volá endpoint server a prohlížeč data bere z payloadu (vysvětleno 2×, zopakovat)
+- `useAsyncData`: víc požadavků do jednoho výsledku nebo data, která nejdou z URL
 - `scoped` rodiče nezasáhne vnitřní elementy potomka (jen jeho kořen a obsah slotu), jinak `:deep()`
 - `NuxtLink` × `@click="navigateTo()"` (skutečný `<a href>`); cizí URL v `navigateTo` vyžaduje `external: true`
 - `server/routes` × `server/api` (prefix URL); auto-import v `shared/utils` neplatí pro podsložky
@@ -25,6 +28,7 @@ Další: 9 `useFetch`, `useAsyncData`, `$fetch`; zbývá 22 lekcí z 30 + závě
 - `ref` mimo funkci vzniká na serveru i v prohlížeči; liší se, kdo ho sdílí (opravná otázka správně)
 
 ## Vrátit se k
+- Server kód od lekce 9 psát přes `defineHandler` z `nuxt/server` (Nuxt 4.7+, explicitní import); starší ukázky mají auto-importovaný `defineEventHandler` z h3. Probrat v lekci 12
 - Lekce 13 a 14 (žák se ptal): dočasná data na serveru, která přežijí refresh (session s id v cookie, `useStorage`), ukázat na košíku
 - Typecheck (lekce 25): dev ani build typy nekontrolují; chce `vue-tsc` + `nuxt typecheck` nebo `typescript.typeCheck`. Zkouška 2026-12-27 v kopii našla chyby i v lekcích 01, 02, 04 a v `useCart.ts`
 - ESLint běží přes `vite-plugin-checker` v `nuxt.config.ts` (2026-12-27), hlášky jsou v panelu Problems; checker z `@nuxt/eslint` vypnutý
