@@ -1,6 +1,6 @@
 # Postup
-Poslední lekce: 7, Composables a utils (hotovo, 2026-12-27)
-Další: 8 assets, styly, SCSS, `public/`; zbývá 23 lekcí z 30 + závěrečný projekt
+Poslední lekce: 8, Assets a styly (hotovo, 2026-12-30)
+Další: 9 `useFetch`, `useAsyncData`, `$fetch`; zbývá 22 lekcí z 30 + závěrečný projekt
 
 ## Lekce
 - [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
@@ -10,8 +10,10 @@ Další: 8 assets, styly, SCSS, `public/`; zbývá 23 lekcí z 30 + závěrečn�
 - [x] 5 Layouts a přechody (2026-12-26; samostatný layout `ukol.vue` s nadpisem žák vynechal)
 - [x] 6 Komponenty (2026-12-27; úkol hotový, kontrola správně po doplnění)
 - [x] 7 Composables a utils (2026-12-27; úkol hotový, bonus `useCookie` neudělán)
+- [x] 8 Assets a styly (2026-12-30; `v-bind()` v úkolu doplnil lektor, kontrola 3 opravena)
 
 ## Slabá místa
+- `scoped` rodiče nezasáhne vnitřní elementy potomka (jen jeho kořen a obsah slotu), jinak `:deep()`
 - `NuxtLink` × `@click="navigateTo()"` (skutečný `<a href>`); cizí URL v `navigateTo` vyžaduje `external: true`
 - `server/routes` × `server/api` (prefix URL); auto-import v `shared/utils` neplatí pro podsložky
 - vnořené routy: `foo.vue` je obal s `<NuxtPage>`, `foo/index.vue` je sourozenec `[id].vue`

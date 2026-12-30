@@ -1,0 +1,8 @@
+// jen proměnné a mixiny: soubor se vkládá do každého SCSS, CSS pravidla by se opakovala
+$mezera: 16px;
+
+@mixin ramecek($barva) {
+    border: 2px solid $barva;
+    border-radius: 8px;
+    padding: $mezera;
+}

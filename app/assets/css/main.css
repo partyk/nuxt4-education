@@ -1,0 +1,4 @@
+/* globální CSS: načte se na všech stránkách, proto jen proměnné */
+:root {
+    --barva-hlavni: #00a86b;
+}

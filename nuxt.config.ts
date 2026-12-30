@@ -5,7 +5,11 @@ import checker from 'vite-plugin-checker';
 export default defineNuxtConfig({
     modules: ['@nuxt/eslint'],
     // ESLint ve stejném checkeru jako vue-tsc, hlášky jsou pak i v panelu Problems
+    // globální styly, na všech stránkách
+    css: ['~/assets/css/main.css'],
     vite: {
+        // proměnné a mixiny dostupné v každém SCSS
+        css: {preprocessorOptions: {scss: {additionalData: '@use "~/assets/scss/_promenne.scss" as *;\n'}}},
         plugins: [
             checker({
                 // Vite má kořen v app/, cesty níž chceme od kořene projektu

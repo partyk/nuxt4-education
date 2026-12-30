@@ -26,8 +26,10 @@ export default withNuxt(
         name: 'projekt/vue',
         files: ['**/*.vue'],
         rules: {
-            // povolí v-on: i @
+            // povolí dlouhé i zkrácené zápisy: v-on: i @, v-bind: i :, v-slot: i #
             'vue/v-on-style': 'off',
+            'vue/v-bind-style': 'off',
+            'vue/v-slot-style': 'off',
         },
     },
     {
