@@ -1,6 +1,6 @@
 # Postup
-Poslední lekce: 9, useFetch, useAsyncData, $fetch (hotovo, 2026-12-30)
-Další: 10 cache a sdílení dat (`useNuxtData`, `refreshNuxtData`, `createUseFetch`); zbývá 21 lekcí z 30 + závěrečný projekt
+Poslední lekce: 10, cache a sdílení dat (hotovo, 2026-12-31)
+Další: 11 stav (useState, useCookie, callOnce, Pinia); zbývá 20 lekcí z 30 + závěrečný projekt
 
 ## Lekce
 - [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
@@ -12,8 +12,11 @@ Další: 10 cache a sdílení dat (`useNuxtData`, `refreshNuxtData`, `createUseF
 - [x] 7 Composables a utils (2026-12-27; úkol hotový, bonus `useCookie` neudělán)
 - [x] 8 Assets a styly (2026-12-30; `v-bind()` v úkolu doplnil lektor, kontrola 3 opravena)
 - [x] 9 useFetch, useAsyncData, $fetch (2026-12-30; úkol hotový, kontrolní otázky po vysvětlení)
+- [x] 10 Cache a sdílení dat (2026-12-31; úkol hotový s pomocí u bodu 2, kontrolní otázky 1 a 2 po vysvětlení)
 
 ## Slabá místa
+- cache: kde leží (paměť prohlížeče, F5 ji smaže) a `getCachedData` + `ctx.cause` (proč jinak nefunguje `refresh`); zopakovat
+- objekty se předávají odkazem: záloha před optimistic update potřebuje kopii měněného objektu
 - `$fetch` × `useFetch`: akce uživatele × data pro vykreslení; po F5 volá endpoint server a prohlížeč data bere z payloadu (vysvětleno 2×, zopakovat)
 - `useAsyncData`: víc požadavků do jednoho výsledku nebo data, která nejdou z URL
 - `scoped` rodiče nezasáhne vnitřní elementy potomka (jen jeho kořen a obsah slotu), jinak `:deep()`
@@ -28,6 +31,7 @@ Další: 10 cache a sdílení dat (`useNuxtData`, `refreshNuxtData`, `createUseF
 - `ref` mimo funkci vzniká na serveru i v prohlížeči; liší se, kdo ho sdílí (opravná otázka správně)
 
 ## Vrátit se k
+- Lekce 14 (žák se ptal): serverová cache s expirací (`defineCachedEventHandler`, `maxAge`) × klientská `getCachedData`; paměť procesu × `$_SESSION` / APCu, více instancí
 - Server kód od lekce 9 psát přes `defineHandler` z `nuxt/server` (Nuxt 4.7+, explicitní import); starší ukázky mají auto-importovaný `defineEventHandler` z h3. Probrat v lekci 12
 - Lekce 13 a 14 (žák se ptal): dočasná data na serveru, která přežijí refresh (session s id v cookie, `useStorage`), ukázat na košíku
 - Typecheck (lekce 25): dev ani build typy nekontrolují; chce `vue-tsc` + `nuxt typecheck` nebo `typescript.typeCheck`. Zkouška 2026-12-27 v kopii našla chyby i v lekcích 01, 02, 04 a v `useCart.ts`
