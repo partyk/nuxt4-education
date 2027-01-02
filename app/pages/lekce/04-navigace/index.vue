@@ -1,7 +1,7 @@
 <script setup lang="ts">
 const hledat = ref('');
 
-// programová navigace: až po akci uživatele, proto ne NuxtLink
+/** programová navigace: až po akci uživatele, proto ne NuxtLink */
 async function odeslat() {
     await navigateTo({path: '/lekce/04-navigace/cil', query: {q: hledat.value}});
 }
@@ -11,6 +11,7 @@ async function odeslat() {
     <main>
         <h1>04 Navigace</h1>
 
+        <!-- NuxtLink: <a href> s přepnutím bez načtení stránky a s prefetch kódu cíle -->
         <ul>
             <li>
                 <NuxtLink to="/lekce/04-navigace/cil">NuxtLink (prefetch, když je vidět)</NuxtLink>
@@ -54,6 +55,7 @@ async function odeslat() {
             </button>
         </NuxtLink>
 
+        <!-- formulář: cíl se zná až po odeslání, proto navigateTo ve funkci -->
         <form @submit.prevent="odeslat">
             <input v-model="hledat" placeholder="hledaný text">
             <button>Hledat</button>

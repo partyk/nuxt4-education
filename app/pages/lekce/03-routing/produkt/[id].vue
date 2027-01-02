@@ -1,9 +1,14 @@
 <script setup lang="ts">
+/**
+ * CO: dynamická routa, [id] je parametr (/produkt/5)
+ * definePageMeta: nastavení stránky, které Nuxt čte při buildu
+ */
 definePageMeta({
     // vrátí false → 404, stránka se vůbec nevykreslí
     validate: route => /^\d+$/.test(String(route.params.id)),
 });
 
+/** useRoute: aktuální adresa, params a query */
 const route = useRoute();
 </script>
 

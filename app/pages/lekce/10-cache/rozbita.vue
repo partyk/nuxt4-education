@@ -1,5 +1,8 @@
 <script setup lang="ts">
-// PAST: getCachedData ignoruje ctx.cause, takže cache vyhraje i nad refresh()
+/**
+ * PAST: getCachedData ignoruje ctx.cause, takže cache vyhraje i nad refresh()
+ * getCachedData rozhoduje, jestli se místo požadavku použijí uložená data
+ */
 const {data, refresh} = await useFetch('/api/lekce/10-cache/products', {
     key: 'lekce10-broken',
     getCachedData: (key, nuxtApp, ctx) => {

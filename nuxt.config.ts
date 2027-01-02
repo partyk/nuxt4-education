@@ -3,7 +3,7 @@ import {fileURLToPath} from 'node:url';
 import checker from 'vite-plugin-checker';
 
 export default defineNuxtConfig({
-    modules: ['@nuxt/eslint'],
+    modules: ['@nuxt/eslint', '@pinia/nuxt'],
     // auto-import i z podsložek app/composables/lekceNN/ (výchozí je jen nejvyšší úroveň)
     imports: {dirs: ['~/composables/**']},
     // ESLint ve stejném checkeru jako vue-tsc, hlášky jsou pak i v panelu Problems

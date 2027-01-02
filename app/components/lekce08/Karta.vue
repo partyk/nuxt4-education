@@ -1,3 +1,4 @@
+<!-- CO: rámeček se slotem. PROČ: ukázka scoped stylů a toho, komu patří obsah slotu -->
 <template>
     <div class="karta">
         <slot/>

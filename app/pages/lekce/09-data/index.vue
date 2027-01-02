@@ -1,7 +1,8 @@
 <script setup lang="ts">
+/** hledaný text, posílá se jako ?q= */
 const search = ref('');
 
-// reaktivní query: změna refu spustí nové načtení
+/** reaktivní query: změna refu spustí nové načtení */
 const {data, status, error, refresh} = await useFetch('/api/lekce/09-data/products', {
     query: {q: search},
     // upraví odpověď dřív, než se uloží do payloadu
@@ -11,13 +12,13 @@ const {data, status, error, refresh} = await useFetch('/api/lekce/09-data/produc
     }),
 });
 
-// lazy: navigace na stránku nečeká, stav hlídáme sami
+/** lazy: navigace na stránku nečeká, stav hlídáme sami */
 const {data: counter, status: counterStatus} = useFetch('/api/lekce/09-data/counter', {
     key: 'lekce09-lazy',
     lazy: true,
 });
 
-// useAsyncData: vlastní funkce, třeba víc požadavků najednou
+/** useAsyncData: vlastní funkce, třeba víc požadavků najednou */
 const {data: summary} = await useAsyncData('lekce09-summary', async () => {
     const [products, cena] = await Promise.all([
         $fetch('/api/lekce/09-data/products'),
@@ -27,7 +28,7 @@ const {data: summary} = await useAsyncData('lekce09-summary', async () => {
     return {count: products.items.length, price: cena.price};
 });
 
-// $fetch: akce vyvolaná uživatelem
+/** $fetch: akce vyvolaná uživatelem */
 const clicked = ref<number>();
 
 async function ping() {
@@ -41,6 +42,7 @@ async function ping() {
         <h1>09 Načítání dat</h1>
 
         <h2>useFetch</h2>
+        <!-- useFetch vrací refy: data, status, error a funkci refresh -->
         <input v-model="search" type="search" placeholder="Hledat">
         <button type="button" @click="refresh()">Načíst znovu</button>
         <p>status: {{ status }}</p>

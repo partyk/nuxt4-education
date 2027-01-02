@@ -1,3 +1,4 @@
+<!-- CO: rodič vnořených rout. Soubor ucet.vue a složka ucet/ se stejným jménem tvoří dvojici -->
 <template>
     <main>
         <h1>Účet (rodič)</h1>

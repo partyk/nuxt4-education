@@ -1,6 +1,8 @@
+<!-- CO: druhý layout. PROČ: ukázka, že stránka si může vybrat jiný obal (layout: 'tmavy') -->
 <template>
     <div class="tmavy">
         <p><NuxtLink to="/lekce/05-layouts">Zpět do světlého layoutu</NuxtLink></p>
+        <!-- sem Nuxt vloží aktuální stránku -->
         <slot />
     </div>
 </template>

@@ -1,5 +1,7 @@
-// ZÁMĚRNÁ CHYBA: ref mimo funkci vznikne jednou pro celý Node proces,
-// na serveru ho tedy sdílí všichni návštěvníci
+/**
+ * ZÁMĚRNÁ CHYBA: ref mimo funkci vznikne jednou pro celý Node proces,
+ * na serveru ho tedy sdílí všichni návštěvníci
+ */
 // eslint-disable-next-line no-restricted-syntax -- záměrná past
 const visits = ref(0);
 

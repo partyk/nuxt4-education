@@ -1,8 +1,9 @@
 <script setup lang="ts">
 import Karta from '~/components/lekce08/Karta.vue';
-// import obrázku vrací jeho výslednou URL (ve webpacku totéž dělá asset loader)
+/** import obrázku vrací jeho výslednou URL (ve webpacku totéž dělá asset loader) */
 import slunce from '~/assets/lekce08/slunce.svg';
 
+/** ref, na který se napojí CSS přes v-bind() */
 const barva = ref('#7c3aed');
 </script>
 
@@ -11,6 +12,7 @@ const barva = ref('#7c3aed');
         <h1>08 Assets a styly</h1>
 
         <h2>public/ a app/assets/</h2>
+        <!-- public/: URL se nemění; assets/: projde buildem a dostane v názvu hash -->
         <img src="/lekce08/public.svg" alt="soubor z public">
         <img src="~/assets/lekce08/mesic.svg" alt="měsíc z assets">
         <img :src="slunce" alt="slunce z importu">
@@ -25,6 +27,7 @@ const barva = ref('#7c3aed');
         <p class="barevny">Barva z refu</p>
 
         <h2>CSS Modules</h2>
+        <!-- CSS Modules: $style je objekt s vygenerovanými jmény tříd -->
         <p :class="$style.zvyrazneny">Třída s vygenerovaným jménem</p>
 
         <p>

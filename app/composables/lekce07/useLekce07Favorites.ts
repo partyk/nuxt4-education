@@ -1,6 +1,6 @@
+/** CO: oblíbené položky v useState. PROČ: víc komponent vidí stejný seznam bez props a emit */
 export function useLekce07Favorites() {
     const ids = useState<string[]>('lekce07-favorites', () => []);
-    // toggle, isFavorite, count
 
     const isFavorite = (id: string): boolean => ids.value.includes(id);
 

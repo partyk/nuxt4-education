@@ -1,5 +1,6 @@
 <template>
     <main>
+        <!-- CO: rozcestník, stránka pro URL / (pages/index.vue). NuxtLink přepíná bez načtení celé stránky -->
         <h1>Lekce Nuxt 4</h1>
         <ul>
             <li><NuxtLink to="/lekce/01-start">01 Založení projektu a struktura</NuxtLink></li>

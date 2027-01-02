@@ -1,4 +1,4 @@
-// composable smí používat i lifecycle hooky komponenty, která ho zavolá
+/** composable smí používat i lifecycle hooky komponenty, která ho zavolá */
 export function useLekce07Width() {
     const width = ref<number | null>(null);
     const update = () => {

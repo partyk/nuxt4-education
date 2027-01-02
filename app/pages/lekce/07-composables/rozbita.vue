@@ -1,7 +1,8 @@
 <script setup lang="ts">
+/** CO: počítadlo návštěv; kde se číslo drží, rozhoduje useLekce07Leak (tam je past i oprava) */
 const {visits} = useLekce07Leak();
 
-// jen na serveru: každé načtení stránky přičte jedničku do cookie
+/** jen na serveru: každé načtení stránky přičte jedničku */
 if (import.meta.server) {
     visits.value++;
 }

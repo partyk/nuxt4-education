@@ -1,8 +1,8 @@
 <script setup lang="ts">
-// výchozí chování: po návratu na stránku se načítá znovu
+/** výchozí chování: po návratu na stránku se načítá znovu */
 const {data, status} = await useFetch('/api/lekce/10-cache/products', {key: 'lekce10-products'});
 
-// stejný endpoint, ale s vlastní cache (musí mít jiný klíč, má jiné volby)
+/** stejný endpoint, ale s vlastní cache (musí mít jiný klíč, má jiné volby) */
 const {data: cached, refresh} = await useLekce10Cached('/api/lekce/10-cache/products', {key: 'lekce10-cached'});
 </script>
 
@@ -17,6 +17,7 @@ const {data: cached, refresh} = await useLekce10Cached('/api/lekce/10-cache/prod
                 <NuxtLink :to="`/lekce/10-cache/${item.id}`">{{ item.name }}</NuxtLink>, {{ item.stock }} ks
             </li>
         </ul>
+        <!-- refreshNuxtData: stáhne data znovu; clearNuxtData: jen je zahodí. Obojí podle klíče, odkudkoli -->
         <button type="button" @click="refreshNuxtData('lekce10-products')">refreshNuxtData</button>
         <button type="button" @click="clearNuxtData('lekce10-products')">clearNuxtData</button>
 

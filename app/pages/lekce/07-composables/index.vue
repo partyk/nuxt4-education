@@ -1,11 +1,12 @@
 <script setup lang="ts">
-// util jde importovat i explicitně, bez importu by fungoval také
+/** util jde importovat i explicitně, bez importu by fungoval také */
 import {pluralCz} from '~/utils/pluralCz';
 
-// dvě volání, jeden stav (stejný klíč useState)
+/** dvě volání, jeden stav (stejný klíč useState) */
 const prvni = useLekce07Clicks();
 const druhy = useLekce07Clicks();
 
+/** composable, který si sám hlídá velikost okna (viz useLekce07Width) */
 const {width} = useLekce07Width();
 </script>
 

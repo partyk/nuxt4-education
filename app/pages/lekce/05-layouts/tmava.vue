@@ -1,4 +1,5 @@
 <script setup lang="ts">
+/** jiný layout: při přechodu se vymění celý obal, nejen stránka */
 definePageMeta({
     layout: 'tmavy',
     pageTransition: {name: 'fade', mode: 'out-in'},

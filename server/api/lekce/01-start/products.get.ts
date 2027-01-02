@@ -1,3 +1,7 @@
+/**
+ * CO: endpoint se seznamem produktů (data natvrdo místo databáze)
+ * PROČ: aplikace si je stáhne přes useFetch
+ */
 export default defineEventHandler(() => {
     console.log('[server/api] běžím jen na serveru');
 

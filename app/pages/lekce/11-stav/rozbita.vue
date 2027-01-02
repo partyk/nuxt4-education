@@ -1,11 +1,11 @@
 <script setup lang="ts">
 import {useLekce11Cart} from '~/composables/lekce11/useLekce11Cart';
 
-// PAST 1: ref se na serveru a v prohlížeči spočítá zvlášť, useState se přenese v payloadu
+/** PAST 1: ref se na serveru a v prohlížeči spočítá zvlášť, useState se přenese v payloadu */
 const fromRef = ref(Math.round(Math.random() * 1000));
 const fromState = useState('lekce11-random', () => Math.round(Math.random() * 1000));
 
-// PAST 2: výchozí hodnota stavu je sdílená konstanta (viz composable)
+/** PAST 2: výchozí hodnota stavu je sdílená konstanta (viz composable) */
 const cart = useLekce11Cart();
 const route = useRoute();
 

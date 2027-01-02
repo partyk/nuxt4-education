@@ -1,5 +1,8 @@
 <script setup lang="ts">
-// komponenty z app/components/ se neimportují
+/**
+ * komponenty z app/components/ se neimportují
+ * přepínače: graf se vytvoří a okno otevře až po kliknutí
+ */
 const graf = ref(false);
 const modal = ref(false);
 </script>
@@ -9,6 +12,7 @@ const modal = ref(false);
         <h1>06 Komponenty</h1>
 
         <h2>Pojmenování podle cesty</h2>
+        <!-- jméno = cesta ve složce components + jméno souboru -->
         <Lekce06BaseBadge>auto-import</Lekce06BaseBadge>
 
         <h2>Lazy</h2>
@@ -17,6 +21,7 @@ const modal = ref(false);
         <LazyLekce06HeavyChart v-if="graf"/>
 
         <h2>ClientOnly</h2>
+        <!-- ClientOnly: obsah se na serveru nevykreslí. PROČ: komponenta potřebuje window -->
         <ClientOnly>
             <Lekce06WindowWidth/>
 
@@ -26,6 +31,7 @@ const modal = ref(false);
             </template>
         </ClientOnly>
 
+        <!-- Teleport: okno je v kódu tady, ale v DOM se vloží jinam (viz Modal.vue) -->
         <h2>Teleport</h2>
         <button type="button" @click="modal = true">Otevřít okno</button>
         <Lekce06Modal v-model="modal"/>

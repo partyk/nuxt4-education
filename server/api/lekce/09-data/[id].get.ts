@@ -1,11 +1,14 @@
-// import { createError, defineHandler, getRouterParams } from 'nuxt/server'
-// import { z } from 'zod'
+/**
+ * import { createError, defineHandler, getRouterParams } from 'nuxt/server'
+ * import { z } from 'zod'
+ */
 
 // const paramsSchema = z.object({
 //     id: z.coerce.number().int(),
 // })
 import {createError, defineHandler, getRouterParam} from 'nuxt/server';
 
+/** CO: detail produktu; [id] v názvu souboru je parametr z URL */
 const products = [
     {id: 1, name: 'Keramický hrnek', price: 249, stock: 12},
     {id: 2, name: 'Bezdrátová myš', price: 599, stock: 0},
@@ -14,10 +17,12 @@ const products = [
 ];
 
 export default defineHandler((event) => {
+    // getRouterParam: hodnota [id], vždy text, proto Number()
     const id = Number(getRouterParam(event, 'id'));
     const product = products.find((item) => item.id === id);
 
     if (!product) {
+        // createError: skončí požadavek daným HTTP stavem, klient ho dostane v error
         throw createError({status: 404, statusText: 'Product not found'});
     }
 

@@ -1,5 +1,8 @@
 <script setup lang="ts">
-// vypíše se v prohlížeči, až se komponenta opravdu vytvoří
+/**
+ * CO: "těžká" komponenta pro ukázku Lazy. PROČ: její kód nemá smysl stahovat, dokud není vidět
+ * vypíše se v prohlížeči, až se komponenta opravdu vytvoří
+ */
 onMounted(() => console.log('Lekce06HeavyChart je v DOM'));
 
 const hodnoty: number[] = [40, 90, 60, 120, 75];

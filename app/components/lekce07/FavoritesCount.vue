@@ -1,4 +1,5 @@
 <script setup lang="ts">
+/** CO: ukazuje počet oblíbených bez props; bere ho ze sdíleného stavu v composable */
 const {count} = useLekce07Favorites();
 </script>
 

@@ -1,4 +1,9 @@
+/**
+ * CO: seznam produktů s hledáním ?q=
+ * PROČ: na něm je vidět reaktivní query, stav načítání a serializace Date
+ */
 export default defineEventHandler(async (event) => {
+    // getQuery: parametry z URL (jako $_GET)
     const {q = ''} = getQuery(event);
     console.log(`[09] products, q="${q}"`);
     // umělé zpomalení, ať je vidět stav načítání

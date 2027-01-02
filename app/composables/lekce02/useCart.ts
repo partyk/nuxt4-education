@@ -1,5 +1,6 @@
 import {computed} from 'vue';
 
+/** CO: composable košíku (funkce se stavem, název začíná use). PROČ: logika mimo komponentu, dá se znovu použít */
 export function useCart() {
     // uvnitř funkce: každé volání dostane vlastní stav
     const prices = ref<number[]>([]);

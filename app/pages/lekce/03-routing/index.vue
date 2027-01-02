@@ -2,6 +2,7 @@
 </script>
 <template>
     <main>
+        <!-- CO: ukázky routování. Routy nikde neregistruješ, vznikají ze souborů v pages/ -->
         <h1>03 Routing</h1>
         <ul>
             <li>

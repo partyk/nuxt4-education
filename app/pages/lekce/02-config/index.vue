@@ -1,5 +1,7 @@
 <script setup lang="ts">
+/** useHead: <title> této stránky přebije výchozí z nuxt.config */
 useHead({title: 'Nuxt 4 lekce 2'});
+/** dvě volání = dva nezávislé stavy; useCounter je auto-importovaný */
 const counter = useCounter();
 const {count, increment} = useCounter(10);
 </script>

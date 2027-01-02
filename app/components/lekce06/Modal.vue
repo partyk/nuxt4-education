@@ -1,4 +1,5 @@
 <script setup lang="ts">
+/** defineModel: obousměrná vazba, rodič píše v-model bez vlastního emit */
 const otevreno = defineModel<boolean>({required: true});
 </script>
 

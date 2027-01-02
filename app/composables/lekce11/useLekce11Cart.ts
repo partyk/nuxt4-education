@@ -1,4 +1,4 @@
-// ZÁMĚRNÁ CHYBA: konstanta mimo funkci je na serveru jedna pro všechny návštěvníky
+/** ZÁMĚRNÁ CHYBA: konstanta mimo funkci je na serveru jedna pro všechny návštěvníky */
 const emptyCart = {items: [] as string[]};
 
 export function useLekce11Cart() {

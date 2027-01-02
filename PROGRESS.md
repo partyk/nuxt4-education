@@ -1,6 +1,6 @@
 # Postup
-Poslední lekce: 11, stav – rozpracovaná (2027-01-02)
-Další: Pinia (dokončení lekce 11), pak 12 server/api; zbývá 20 lekcí z 30 (včetně 11) + závěrečný projekt
+Poslední lekce: 11, stav (hotovo, 2027-01-02)
+Další: 12 server/api (metody, query, body, validace); zbývá 19 lekcí z 30 + závěrečný projekt
 
 ## Lekce
 - [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
@@ -13,7 +13,7 @@ Další: Pinia (dokončení lekce 11), pak 12 server/api; zbývá 20 lekcí z 30
 - [x] 8 Assets a styly (2026-12-30; `v-bind()` v úkolu doplnil lektor, kontrola 3 opravena)
 - [x] 9 useFetch, useAsyncData, $fetch (2026-12-30; úkol hotový, kontrolní otázky po vysvětlení)
 - [x] 10 Cache a sdílení dat (2026-12-31; úkol hotový s pomocí u bodu 2, kontrolní otázky 1 a 2 po vysvětlení)
-- [ ] 11 Stav (probíhá od 2027-01-02: úkol hotový, kontrolní otázky 1 a 3 správně, 2 po vysvětlení; zbývá Pinia)
+- [x] 11 Stav (2027-01-02; úkol s měnou hotový, kontrolní otázky 1 a 3 správně, 2 po vysvětlení; Pinia a stránkování jako ukázka, úkol `clearSelected` + výběr přes F5 neudělán)
 
 ## Slabá místa
 - `useState` výchozí hodnotu nekopíruje: konstanta mimo funkci je na serveru sdílená všemi návštěvníky (zopakovat)
@@ -34,6 +34,8 @@ Další: Pinia (dokončení lekce 11), pak 12 server/api; zbývá 20 lekcí z 30
 - `ref` mimo funkci vzniká na serveru i v prohlížeči; liší se, kdo ho sdílí (opravná otázka správně)
 
 ## Vrátit se k
+- Pinia: `storeToRefs`, `$patch`, `$subscribe`, `pinia-plugin-persistedstate` (ptal se na persistenci); stránkování `/lekce/11-stav/strankovani-pinia` čeká na úkol
+- Lekce 7: `useLekce07Leak.ts` je v rozbité variantě, ale odkaz říká „opravená past“; rozhodnout, co upravit
 - Lekce 14 (žák se ptal): serverová cache s expirací (`defineCachedEventHandler`, `maxAge`) × klientská `getCachedData`; paměť procesu × `$_SESSION` / APCu, více instancí
 - Server kód od lekce 9 psát přes `defineHandler` z `nuxt/server` (Nuxt 4.7+, explicitní import); starší ukázky mají auto-importovaný `defineEventHandler` z h3. Probrat v lekci 12
 - Lekce 13 a 14 (žák se ptal): dočasná data na serveru, která přežijí refresh (session s id v cookie, `useStorage`), ukázat na košíku
@@ -45,6 +47,7 @@ Další: Pinia (dokončení lekce 11), pak 12 server/api; zbývá 20 lekcí z 30
 - Prefetch komponent v dev režimu neběží (jen v `build` + `preview`)
 
 ## Poznámky o tom, jak se mi učí
+- Ukázky chce všude okomentované: co to je a proč (zapsáno i do skillu, 2027-01-02).
 - Composables a komponenty lekce patří do podsložky `lekceNN/` (`app/composables/lekce11/`), ať kořen nebobtná.
 - Spíš preferuje explicitní importy, aby bylo vidět, odkud co je.
 - Příkazy chce spouštět sám a ke každé volbě dostat vysvětlení.

@@ -1,3 +1,4 @@
+<!-- CO: rodičovská routa ke složce rozbito/. PROČ: past, bez NuxtPage se potomek neukáže -->
 <template>
     <main>
         <!-- ZÁMĚRNĚ: chybí <NuxtPage />, potomek se nemá kam vykreslit -->

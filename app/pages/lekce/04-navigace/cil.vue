@@ -1,4 +1,5 @@
 <script setup lang="ts">
+/** CO: cílová stránka odkazů; ukazuje, co přišlo v query */
 const route = useRoute();
 </script>
 

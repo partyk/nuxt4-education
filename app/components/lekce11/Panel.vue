@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import {useLekce11Color} from '~/composables/lekce11/useLekce11Color';
 
-// žádné props ani emit: stejný klíč vrací stejný stav jako ve stránce
+/** žádné props ani emit: stejný klíč vrací stejný stav jako ve stránce */
 const color = useLekce11Color();
 </script>
 
