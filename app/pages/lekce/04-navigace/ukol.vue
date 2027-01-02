@@ -31,7 +31,7 @@ const handleSubmit = async () => {
                                 id: item.id,
                             },
                         }">
-                    Produkt {{item.name}} cena {{formatPrice(item.price)}}
+                    Produkt {{item.name}} cena {{formatPrice(item.price, 'CZK')}}
                 </NuxtLink>
             </li>
         </ul>

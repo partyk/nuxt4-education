@@ -12,6 +12,7 @@
             <li><NuxtLink to="/lekce/08-styly">08 Assets a styly</NuxtLink></li>
             <li><NuxtLink to="/lekce/09-data">09 Načítání dat</NuxtLink></li>
             <li><NuxtLink to="/lekce/10-cache">10 Cache a sdílení dat</NuxtLink></li>
+            <li><NuxtLink to="/lekce/11-stav">11 Stav</NuxtLink></li>
         </ul>
     </main>
 </template>

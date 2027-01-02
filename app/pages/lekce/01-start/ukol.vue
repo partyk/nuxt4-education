@@ -5,7 +5,7 @@ const {data} = await useFetch('/api/lekce/01-start/cena');
 
 <template>
     <p>
-        {{data?.name}} {{formatPrice(data?.price || 0)}}
+        {{data?.name}} {{formatPrice(data?.price || 0, 'CZK')}}
     </p>
 </template>
 

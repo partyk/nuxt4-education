@@ -1,6 +1,6 @@
 # Postup
-Poslední lekce: 10, cache a sdílení dat (hotovo, 2026-12-31)
-Další: 11 stav (useState, useCookie, callOnce, Pinia); zbývá 20 lekcí z 30 + závěrečný projekt
+Poslední lekce: 11, stav – rozpracovaná (2027-01-02)
+Další: Pinia (dokončení lekce 11), pak 12 server/api; zbývá 20 lekcí z 30 (včetně 11) + závěrečný projekt
 
 ## Lekce
 - [x] 1 Založení projektu (2026-12-26; v úkolu chybělo jen `formatPrice` v endpointu)
@@ -13,8 +13,11 @@ Další: 11 stav (useState, useCookie, callOnce, Pinia); zbývá 20 lekcí z 30 
 - [x] 8 Assets a styly (2026-12-30; `v-bind()` v úkolu doplnil lektor, kontrola 3 opravena)
 - [x] 9 useFetch, useAsyncData, $fetch (2026-12-30; úkol hotový, kontrolní otázky po vysvětlení)
 - [x] 10 Cache a sdílení dat (2026-12-31; úkol hotový s pomocí u bodu 2, kontrolní otázky 1 a 2 po vysvětlení)
+- [ ] 11 Stav (probíhá od 2027-01-02: úkol hotový, kontrolní otázky 1 a 3 správně, 2 po vysvětlení; zbývá Pinia)
 
 ## Slabá místa
+- `useState` výchozí hodnotu nekopíruje: konstanta mimo funkci je na serveru sdílená všemi návštěvníky (zopakovat)
+- `useCookie`: hodnota je vstup od uživatele, typ za běhu nic nehlídá a `default` platí jen bez cookie (vysvětleno, zopakovat)
 - cache: kde leží (paměť prohlížeče, F5 ji smaže) a `getCachedData` + `ctx.cause` (proč jinak nefunguje `refresh`); zopakovat
 - objekty se předávají odkazem: záloha před optimistic update potřebuje kopii měněného objektu
 - `$fetch` × `useFetch`: akce uživatele × data pro vykreslení; po F5 volá endpoint server a prohlížeč data bere z payloadu (vysvětleno 2×, zopakovat)
@@ -42,5 +45,6 @@ Další: 11 stav (useState, useCookie, callOnce, Pinia); zbývá 20 lekcí z 30 
 - Prefetch komponent v dev režimu neběží (jen v `build` + `preview`)
 
 ## Poznámky o tom, jak se mi učí
+- Composables a komponenty lekce patří do podsložky `lekceNN/` (`app/composables/lekce11/`), ať kořen nebobtná.
 - Spíš preferuje explicitní importy, aby bylo vidět, odkud co je.
 - Příkazy chce spouštět sám a ke každé volbě dostat vysvětlení.

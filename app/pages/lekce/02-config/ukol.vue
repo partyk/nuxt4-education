@@ -5,7 +5,7 @@ const {priceAll, add} = useCart();
 <template>
     <div>
         <p>
-            {{ formatPrice(priceAll) }}
+            {{ formatPrice(priceAll, 'CZK') }}
         </p>
         <button @click.prevent="add(Math.floor(Math.random() * (1000 - 10 + 1)) + 10)">Add</button>
     </div>
